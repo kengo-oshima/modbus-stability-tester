@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Privacy Policy for Modbus Stability Tester (com.oshima.modbusstabilitytester) — an offline-first Android Modbus RTU & TCP stability testing and field commissioning utility.">
+  <title>Privacy Policy — Modbus Stability Tester</title>
+  <style>
+    /* =====================================================================
+       Modbus Stability Tester Design Tokens — Precision Instrument Aesthetic
+       Neutrals: Off-white / Deep Charcoal Slate (no pure black + neon)
+       Accents:  Precision Indigo (primary) + Instrument Cyan (restrained)
+       Contrast: WCAG AA+ / AAA tuned across both Light and Dark modes
+       ===================================================================== */
+    :root {
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --surface-subtle: #F1F5F9;
+      --text-primary: #0F172A;
+      --text-secondary: #334155;
+      --text-muted: #475569;
+      --border: #E2E8F0;
+      --accent: #3730A3;
+      --accent-soft: rgba(55, 48, 163, 0.08);
+      --accent-border: rgba(55, 48, 163, 0.24);
+      --cyan: #0E7490;
+      --cyan-soft: rgba(14, 116, 144, 0.08);
+      --cyan-border: rgba(14, 116, 144, 0.26);
+      --safe: #047857;
+      --safe-soft: rgba(4, 120, 87, 0.08);
+      --safe-border: rgba(4, 120, 87, 0.24);
+      --link: #3730A3;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-pill: 999px;
+      --max-width: 780px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0F172A;
+        --surface: #1E293B;
+        --surface-subtle: #162032;
+        --text-primary: #F8FAFC;
+        --text-secondary: #CBD5E1;
+        --text-muted: #94A3B8;
+        --border: #334155;
+        --accent: #818CF8;
+        --accent-soft: rgba(129, 140, 248, 0.14);
+        --accent-border: rgba(129, 140, 248, 0.32);
+        --cyan: #22D3EE;
+        --cyan-soft: rgba(34, 211, 238, 0.12);
+        --cyan-border: rgba(34, 211, 238, 0.30);
+        --safe: #34D399;
+        --safe-soft: rgba(52, 211, 153, 0.12);
+        --safe-border: rgba(52, 211, 153, 0.28);
+        --link: #A5B4FC;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    header.page-header {
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius-pill);
+    }
+
+    .badge-cyan {
+      display: inline-block;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      color: var(--cyan);
+      background-color: var(--cyan-soft);
+      border: 1px solid var(--cyan-border);
+      border-radius: var(--radius-pill);
+    }
+
+    .badge-safe {
+      display: inline-block;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      color: var(--safe);
+      background-color: var(--safe-soft);
+      border: 1px solid var(--safe-border);
+      border-radius: var(--radius-pill);
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.7rem, 3.5vw, 2.2rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: var(--text-primary);
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+    }
+
+    .meta code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+    }
+
+    .summary-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-lg);
+      padding: 20px 24px;
+      margin-bottom: 32px;
+    }
+
+    .summary-card h2 {
+      margin: 0 0 12px;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+    }
+
+    .summary-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 10px 20px;
+    }
+
+    .summary-grid li {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .summary-grid li::before {
+      content: "\2713";
+      position: absolute;
+      left: 0;
+      color: var(--cyan);
+      font-weight: 700;
+    }
+
+    main section {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    main section h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+    }
+
+    main section p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    main section p:last-child {
+      margin-bottom: 0;
+    }
+
+    main section ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    main section ul:last-child {
+      margin-bottom: 0;
+    }
+
+    main section li {
+      margin-bottom: 8px;
+    }
+
+    main section li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    code.inline {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.87em;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+    }
+
+    .note-box {
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--cyan);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      margin-top: 12px;
+      font-size: 14.5px;
+      color: var(--text-secondary);
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      opacity: 0.85;
+    }
+
+    .contact-box {
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-top: 12px;
+      font-size: 15px;
+    }
+
+    .contact-box p {
+      margin: 0 0 6px;
+    }
+
+    .contact-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer.page-footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 16px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 16px 48px;
+      }
+
+      .summary-card,
+      main section {
+        padding: 18px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        color: #000000;
+      }
+
+      .summary-card,
+      main section {
+        border: 1px solid #CBD5E1;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="page-header">
+      <div class="badge-row">
+        <span class="badge">Privacy Policy</span>
+        <span class="badge-cyan">RTU &amp; TCP Field Utility</span>
+        <span class="badge-safe">Local-Only Storage</span>
+      </div>
+      <h1>Modbus Stability Tester</h1>
+      <p class="meta">
+        <span>Package: <code>com.oshima.modbusstabilitytester</code></span>
+        <span>Effective Date: <strong>December 16, 2026</strong></span>
+      </p>
+    </header>
+
+    <aside class="summary-card" aria-label="Privacy at a glance">
+      <h2>Privacy at a Glance</h2>
+      <ul class="summary-grid">
+        <li>Zero developer servers — no account or cloud required</li>
+        <li>No ads, ad networks, or developer analytics SDKs</li>
+        <li>Test logs, profiles &amp; reports stay on your device</li>
+        <li>LAN network access is only for your Modbus TCP devices &amp; Play Billing</li>
+        <li>Diagnostic bundles mask IPs &amp; hostnames by default</li>
+        <li>No location, camera, contacts, or storage permissions</li>
+      </ul>
+    </aside>
+
+    <main>
+      <section id="overview">
+        <h2>1. Overview</h2>
+        <p>
+          This Privacy Policy explains how <strong>Modbus Stability Tester</strong>
+          (<code class="inline">com.oshima.modbusstabilitytester</code>, referred to as &ldquo;the App&rdquo;),
+          published by <strong>BigIsland</strong>, handles data and device permissions on Android.
+        </p>
+        <p>
+          Modbus Stability Tester is an offline-first industrial communication diagnostic tool for running
+          Modbus RTU (USB-OTG RS-485), Modbus TCP, RTU-over-TCP, and in-memory Demo Simulator stability tests
+          and generating field commissioning reports without creating an account or connecting to any
+          developer-operated server.
+        </p>
+      </section>
+
+      <section id="local-storage">
+        <h2>2. Local-Only Data Storage</h2>
+        <p>
+          <strong>We do not collect, upload, sell, or store your industrial device configurations, register readings,
+          stability test runs, or reports on any developer server.</strong> All application data is stored locally
+          in private app storage on your Android device using SQLite / Room and Android DataStore, including:
+        </p>
+        <ul>
+          <li>Connection profiles (transport type, serial parameters, LAN host/IP and port, Slave/Unit ID, and register definitions)</li>
+          <li>Stability test runs, latency histograms, time-series buckets, individual polling samples (subject to local per-run caps), and error counters</li>
+          <li>Local write-operation audit events recorded when Write Mode is explicitly unlocked</li>
+          <li>Optional report metadata you enter manually (company name, site/project name, equipment tag, technician name, and field notes)</li>
+          <li>App preferences (theme, address notation, default paper size, and local Pro entitlement cache)</li>
+        </ul>
+      </section>
+
+      <section id="no-ads-analytics">
+        <h2>3. No Ads, No Accounts &amp; No Developer Analytics SDKs</h2>
+        <p>
+          Modbus Stability Tester requires <strong>no user account or login</strong>, shows <strong>no advertisements</strong>,
+          and integrates <strong>no third-party advertising networks or developer-operated analytics, crash-reporting,
+          or user-tracking SDKs</strong>.
+        </p>
+        <p>
+          The optional one-time Pro unlock uses the <strong>Google Play Billing</strong> library and the Google Play
+          services components it relies on. Those Google components operate under the
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>;
+          Modbus Stability Tester itself never transmits your Modbus traffic, profiles, logs, or reports to any
+          developer server.
+        </p>
+      </section>
+
+      <section id="permissions">
+        <h2>4. Device Permissions &amp; Hardware Access</h2>
+        <ul>
+          <li>
+            <strong>Network Access (<code class="inline">android.permission.INTERNET</code>, <code class="inline">android.permission.ACCESS_NETWORK_STATE</code>, <code class="inline">android.permission.CHANGE_NETWORK_STATE</code>):</strong>
+            Used exclusively to (a) open direct local-network (LAN) sockets and check network state for Modbus TCP
+            or RTU-over-TCP devices and gateways whose IP address or hostname you explicitly configure, and (b)
+            communicate with Google Play Billing (and the Google Play services components it relies on) to process
+            or restore the optional Pro unlock. The built-in Demo Simulator runs entirely in app memory and does not
+            open any network ports.
+          </li>
+          <li>
+            <strong>USB Host (<code class="inline">android.hardware.usb.host</code> — Optional):</strong>
+            Used strictly to communicate locally with USB-to-RS485 serial adapters (such as FTDI, Silicon Labs CP210x,
+            and WCH CH34x adapters) physically attached to your Android device via USB-OTG. Devices without USB Host
+            support can still use Modbus TCP and the Demo Simulator.
+          </li>
+          <li>
+            <strong>Foreground Service, Notifications &amp; Wake Lock (<code class="inline">FOREGROUND_SERVICE</code>, <code class="inline">FOREGROUND_SERVICE_CONNECTED_DEVICE</code>, <code class="inline">POST_NOTIFICATIONS</code>, <code class="inline">WAKE_LOCK</code>):</strong>
+            Used strictly during user-initiated stability tests to keep active Modbus polling running reliably when
+            the screen turns off or the App moves to the background, show an ongoing status notification with a
+            Stop button, and prevent premature CPU sleep while a test is active. All locks and services are released
+            automatically when the test completes or is stopped.
+          </li>
+          <li>
+            <strong>Google Play Billing (<code class="inline">com.android.vending.BILLING</code>):</strong>
+            Used to initiate the optional one-time Pro purchase, verify entitlement status, and restore purchases
+            through Google Play.
+          </li>
+          <li>
+            <strong>Permissions We Do Not Request:</strong>
+            Modbus Stability Tester does <strong>not</strong> request location permissions
+            (<code class="inline">ACCESS_FINE_LOCATION</code>, <code class="inline">ACCESS_COARSE_LOCATION</code>),
+            camera (<code class="inline">CAMERA</code>), microphone, contacts, call logs, advertising ID, battery
+            optimization exemptions (<code class="inline">REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>), or broad
+            external storage permissions (<code class="inline">READ_EXTERNAL_STORAGE</code>,
+            <code class="inline">WRITE_EXTERNAL_STORAGE</code>, <code class="inline">MANAGE_EXTERNAL_STORAGE</code>).
+          </li>
+        </ul>
+      </section>
+
+      <section id="sharing">
+        <h2>5. User-Initiated Exports, Diagnostic Bundles &amp; Sharing</h2>
+        <p>
+          All PDF commissioning reports, CSV polling/snapshot logs, JSON device profiles, and troubleshooting
+          diagnostic bundles are generated entirely on your device. No file is ever transmitted automatically —
+          files leave the App <strong>only when you explicitly initiate a share action</strong>:
+        </p>
+        <ul>
+          <li><strong>Share Sheet (<code class="inline">FileProvider</code>):</strong> All exports (PDF reports, CSV logs, JSON profiles, and diagnostic bundles) are written to temporary app-private cache and shared via Android&rsquo;s Share Sheet with temporary read-only access to the app or storage destination you pick (such as email, Slack, Teams, messaging, or a file/cloud app).</li>
+          <li><strong>System File Picker (JSON Profile Import):</strong> When importing a JSON device profile, Android&rsquo;s system file picker grants the App read access only to the specific <code class="inline">.json</code> file you select.</li>
+        </ul>
+        <div class="note-box">
+          <strong>Privacy-Safe Defaults:</strong> Troubleshooting <strong>diagnostic log bundles</strong> mask IP
+          addresses, hostnames, and site/personal metadata by default and are shared only through your device&rsquo;s
+          Share Sheet — never auto-uploaded. Exported <strong>JSON profiles</strong> exclude IP addresses and site
+          names by default, and imported profiles always reset write flags to read-only for equipment safety.
+        </div>
+        <p>
+          Once you share an exported file to another app or cloud service, that file is governed by the privacy
+          policy of the receiving app or service.
+        </p>
+      </section>
+
+      <section id="in-app-purchases">
+        <h2>6. In-App Purchases (Google Play Billing)</h2>
+        <p>
+          Modbus Stability Tester offers a single optional <strong>One-time Pro unlock</strong>
+          (<code class="inline">modbus_pro_unlock</code>, with no subscription), processed exclusively through
+          <strong>Google Play Billing</strong>.
+        </p>
+        <ul>
+          <li>All payment details, billing transactions, taxes, receipts, and refunds are processed and managed directly by Google.</li>
+          <li>The App queries Google Play to verify and restore your Pro entitlement; this requires a network connection. We do not receive payment details or purchase tokens on any developer server.</li>
+          <li>To keep Pro features available offline in factories, electrical rooms, and remote sites, the App caches your verified Pro status locally in Android DataStore.</li>
+        </ul>
+        <p>
+          For details on how Google handles billing and purchase data, please review the
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section id="retention-deletion">
+        <h2>7. Data Retention &amp; Deletion</h2>
+        <p>
+          Because all operational data stays on your device, you have full control over retention and deletion:
+        </p>
+        <ul>
+          <li><strong>Android Auto Backup Disabled:</strong> Android&rsquo;s automatic cloud backup is disabled (<code class="inline">allowBackup=&quot;false&quot;</code>) so your local industrial device profiles and test databases are not automatically uploaded to cloud backup.</li>
+          <li><strong>In-App Deletion &amp; Retention Limits:</strong> Delete individual test runs or connection profiles directly inside the App at any time. Older stability runs are also pruned automatically according to the local run-history retention setting.</li>
+          <li><strong>Permanent Erasure:</strong> Clear the App&rsquo;s storage via Android System Settings or uninstall Modbus Stability Tester to permanently remove all local Room databases, DataStore preferences, cached entitlements, and temporary export files. Any PDF, CSV, JSON, or diagnostic files you shared outside the App remain under your control.</li>
+        </ul>
+        <p>
+          <strong>Privacy Rights (GDPR, CCPA &amp; Similar Laws):</strong> Because Modbus Stability Tester does not
+          collect or store personal data on any developer server, we hold no server-side personal information to
+          access, export, or delete — you already hold and control all of your data directly on your device.
+        </p>
+      </section>
+
+      <section id="disclaimers">
+        <h2>8. Diagnostic Scope, Safety &amp; Trademark Notice</h2>
+        <ul>
+          <li><strong>Diagnostic Record Only:</strong> Reports generated by Modbus Stability Tester are field diagnostic records only and are not calibration, safety, or regulatory compliance certificates.</li>
+          <li><strong>Simulated Data:</strong> Outputs created while using the built-in Demo Simulator are clearly marked <code class="inline">DEMO</code> in the interface and <code class="inline">Simulated data</code> on exported reports.</li>
+          <li><strong>Equipment Safety:</strong> The App defaults to Read-Only Safe Mode; operators remain solely responsible for verifying target addresses, values, and safety conditions before unlocking and performing any write operation on live equipment.</li>
+          <li><strong>Trademark Non-Affiliation:</strong> Modbus&reg; is a trademark of its respective owner. This app is not affiliated with or endorsed by the Modbus Organization.</li>
+        </ul>
+      </section>
+
+      <section id="children">
+        <h2>9. Children&rsquo;s Privacy</h2>
+        <p>
+          Modbus Stability Tester is an industrial engineering and field-commissioning utility intended for adults
+          and workplace use. It is not directed to children under 13 (or the applicable age of digital consent in
+          your jurisdiction), and we do not knowingly collect personal information from children.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>10. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect app updates, permission changes, or legal
+          requirements. Any updates will be posted on this page with a revised Effective Date.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>11. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy or how Modbus Stability Tester handles data on your
+          device, please contact us:
+        </p>
+        <div class="contact-box">
+          <p><strong>Developer:</strong> BigIsland</p>
+          <p><strong>App:</strong> Modbus Stability Tester (<code class="inline">com.oshima.modbusstabilitytester</code>)</p>
+          <p><strong>Support Email:</strong> <a href="mailto:kengo-oshima-ai@muse.ai">kengo-oshima-ai@muse.ai</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <span>Modbus Stability Tester (<code class="inline">com.oshima.modbusstabilitytester</code>)</span>
+      <span>Effective Date: December 16, 2026</span>
+    </footer>
+  </div>
+</body>
+</html>
